@@ -2,8 +2,6 @@
 
 # Windows on REDMAGIC 11 Pro
 
-**NX809J · qwjujube · Snapdragon 8 Elite Gen 5**
-
 
 I am not liable for bricked devices, missing recovery partitions, dead zte factoryline workers, dead UFSs, dead pmics, dead ram, dead display ics, dead cpus, any zte/nubia/redmagic shenanigans, dead cats or dogs, nuclear war or you getting fired because you forgot to boot back into android for the alarm.
 > **Slot B only.** Slot A WILL damage the partition table on the phone!!!!!!
