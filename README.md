@@ -1,4 +1,4 @@
-<img align="right" src="assets/Redmagic-11-Pro.png" width="400" alt="Illustration of the NX809J">
+<img align="right" src="assets/Redmagic-11-Pro.png" width="600" alt="Illustration of the NX809J">
 
 # Windows on REDMAGIC 11 Pro
 
