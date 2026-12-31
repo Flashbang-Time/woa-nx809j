@@ -5,11 +5,8 @@
 **NX809J · qwjujube · Snapdragon 8 Elite Gen 5**
 
 [![ARM64](https://img.shields.io/badge/Windows_11-ARM64-0078D4?style=flat-square)](guide/status.md) [![Stage](https://img.shields.io/badge/WinPE-booting-168455?style=flat-square)](guide/status.md)
-
-Windows PE boots on the phone and accepts single-finger input. The full Windows 11 installation reaches a blue screen during early hardware initialization. The next test targets interrupt setup.
-
-> [!CAUTION]
-> **Slot B only.** Slot A has been reported to damage the partition table on the test phone. Keep a verified off-device backup and a working recovery path. Never initialize the phone disk when Windows prompts you.
+I am not liable for bricked devices, missing recovery partitions, dead zte factoryline workers, dead UFSs, dead pmics, dead ram, dead display ics, dead cpus, any zte/nubia/redmagic shenanigans, dead cats or dogs, nuclear war or you getting fired because you forgot to boot back into android for the alarm.
+> **Slot B only.** Slot A WILL damage the partition table on the phone!!!!!!
 
 ## Get started
 
@@ -30,4 +27,4 @@ Windows PE boots on the phone and accepts single-finger input. The full Windows 
 
 [UEFI](https://github.com/Flashbang-Time/Mu-Silicium/tree/main/Platforms/ZTE/nx809jPkg) · [Touch driver](https://github.com/Flashbang-Time/nx809j-touch-driver) · [Report a test](https://github.com/Flashbang-Time/woa-nx809j/issues/new/choose)
 
-Maintained by [Flashbang-Time](https://github.com/Flashbang-Time). This independent project is in development. There is no supported daily-use installer yet.
+This independent project is in development, there is no installer yet, dummy...
