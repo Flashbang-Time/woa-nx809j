@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="492" viewBox="0 0 300 492">
+<title>NX809J development milestone illustration</title>
+<defs>
+<linearGradient id="frame" x2="1" y2="1"><stop stop-color="#b2bdcc"/><stop offset=".5" stop-color="#414857"/><stop offset="1" stop-color="#788393"/></linearGradient>
+<linearGradient id="glass" x2=".35" y2="1"><stop stop-color="#081328"/><stop offset="1" stop-color="#183c86"/></linearGradient>
+<clipPath id="screen"><rect x="49" y="21" width="202" height="450" rx="16"/></clipPath>
+</defs>
+<rect x="256" y="93" width="4" height="64" rx="2" fill="#777e8a"/>
+<rect x="256" y="184" width="4" height="33" rx="2" fill="#e53043"/>
+<rect x="41" y="13" width="218" height="466" rx="24" fill="#101620" stroke="url(#frame)" stroke-width="3"/>
+<g clip-path="url(#screen)">
+<rect width="300" height="490" fill="url(#glass)"/>
+<path d="M-15 338L292 70V156L-15 424" fill="#1050cd"/>
+<path d="M-15 385L292 117V153L-15 423" fill="#338bfd"/>
+<path d="M-15 424L292 156V162L-15 430" fill="#8ad9ff"/>
+<path d="M-15 474L292 206V245L-15 513" fill="#0c2450"/>
+<g fill="white" font-family="Segoe UI,Arial,sans-serif">
+<text x="66" y="55" font-size="10" letter-spacing="2">REDMAGIC</text>
+<text x="65" y="115" font-weight="700" font-size="37">NX809J</text>
+<text x="67" y="139" font-size="14">Windows on ARM</text>
+<rect x="62" y="346" width="176" height="94" rx="9" fill="#081328"/>
+<circle cx="79" cy="369" r="4" fill="#4bebae"/>
+<text x="91" y="373" font-size="12" font-weight="bold">Windows PE</text>
+<text x="75" y="397" font-size="12">Boot confirmed</text>
+<text x="75" y="417" font-size="12">Single-touch input</text>
+</g></g></svg>

@@ -1,0 +1,30 @@
+name: Device test report
+description: Record a boot, recovery or driver result on NX809J
+title: "[NX809J] "
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device and storage capacity
+      placeholder: REDMAGIC 11 Pro NX809J, 1 TB
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Software and slot
+      description: Include stock build, current slot, UEFI banner, Windows build or WinPE, and driver version if known.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Test and result
+      description: What changed since the last test? Include the last successful step, expected result and actual behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error details
+      description: Include the exact STOP code, four parameters if visible and any filename. Redact identifiers. Do not attach full dumps or partition images.

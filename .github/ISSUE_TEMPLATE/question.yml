@@ -1,0 +1,11 @@
+name: Device question
+description: Ask about a specific step or compatibility
+title: "[Question] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need help with?
+      description: Include the guide step, device model and current boot environment. Omit serial numbers and personal data.
+    validations:
+      required: true
