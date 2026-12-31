@@ -4,7 +4,7 @@
 
 
 I am not liable for bricked devices, missing recovery partitions, dead zte factoryline workers, dead UFSs, dead pmics, dead ram, dead display ics, dead cpus, any zte/nubia/redmagic shenanigans, any edl madness, fuse updates, dead cats or dogs, nuclear war or you getting fired because you forgot to boot back into android for the alarm.
-> **Slot B only.** Slot A WILL damage the partition table on the phone!!!!!!
+> DO NOT SWITCH SLOTS you WILL damage the partition table on the phone!!!!!!
 
 FLASH AT YOUR OWN RISK!!!! If you don't know what you're doing, ask for help or be gone.
 ## Get started
