@@ -1,4 +1,4 @@
-<img align="right" src="assets/Redmagic-11-Pro.png" width="248" alt="Illustration of the NX809J showing the Windows PE milestone">
+<img align="right" src="assets/Redmagic-11-Pro.png" width="400" alt="Illustration of the NX809J">
 
 # Windows on REDMAGIC 11 Pro
 
